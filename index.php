@@ -1,6 +1,8 @@
 <?php
 require_once __DIR__ . '/includes/init.php';
 
+exigir_login();
+
 // Query é consulta
 $produtos = $pdo->query('select * from produtos order by nome')->fetchAll();
 
